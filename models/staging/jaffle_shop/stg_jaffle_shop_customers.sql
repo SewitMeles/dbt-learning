@@ -3,4 +3,4 @@
         first_name,
         last_name
 
-    from dbt_sewit.raw_customers
+    from {{ source('jaffle_shop', 'customers') }}
